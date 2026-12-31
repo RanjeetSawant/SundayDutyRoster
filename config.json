@@ -1,6 +1,6 @@
 {
   "startSunday": "2026-09-27",
-  "toiletStartSunday": "2026-09-27",
+  "toiletStartSunday": "2027-01-03",
   "members": [
     "Ranjeet",
     "Sajal",
@@ -16,11 +16,11 @@
     "Sajal-Don"
   ],
   "toiletOrder": [
-    "Badshaha-bhai",
     "Atharv-Saheb",
     "Mukesh",
     "Sajal-Don",
-    "Ranjeet-bhaiya"
+    "Ranjeet-bhaiya",
+    "Badshaha-bhai"
     
   ]
 }
